@@ -16,5 +16,25 @@ Just do the stuff for fun. I am enthusiast :feelsgood:
 <td>something other because I forgor💀</td>
 </tr></table>
 
+<table><tr><th colspan="4">All my projects</th></tr><tr>
+<th rowspan="3">Actively developing</th>
+<td>PS3Sweeper+</td>
+<td>Big Money: PS3 Recreation</td>
+<td>Ultimate Cross Adventure</td>
+</tr><tr>
+<td>Raise the Koishi: Re-Coded</td>
+<td>Orange Roulette: PS3 Edition</td>
+<td>Baldi's Basics: PS3 Edition</td>
+</tr><tr>
+<td>Mario Party 4: PS3 Port</td>
+<td>DoodleBob and the Magic Pencil: PS3 Port</td>
+<td></td>
+</tr><tr>
+<th>Not working anymore</th>
+<td>Baldi's Basics: PS3 Edition (Legacy / GMS1.4)</td>
+<td>Minesweeper Plus: PS3 Edition (GMS1.4)</td>
+<td>Friday Night Funkin: GMCell Engine</td>
+</tr></table>
+
 # Something else
 I still work on my proper description, pls wait :>
