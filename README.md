@@ -26,18 +26,23 @@ Just do the stuff for fun. I am enthusiast :feelsgood:
 <td>Raise the Koishi: Re-Coded</td>
 <td>Orange Roulette: PS3 Edition</td>
 </tr><tr>
-<td>Baldi's Basics: PS3 Edition</td>
 <td>Mario Party 4: PS3 Port</td>
 <td>DoodleBob and the Magic Pencil: PS3 Port</td>
-</tr><tr>
 <td>Hong Kong 97 for PS3</td>
+</tr><tr>
 <td>Larry With a Magic Scarf</td>
 <td>Lost Faith</td>
+<td></td>
 </tr><tr>
-<th>Not working anymore</th>
+<th rowspan="2">Not working anymore</th>
 <td>Baldi's Basics: PS3 Edition (Legacy / GMS1.4)</td>
 <td>Minesweeper Plus: PS3 Edition (GMS1.4)</td>
 <td>Friday Night Funkin: GMCell Engine</td>
+</tr><tr>
+<td>Baldi's Basics: PS3 Edition</td>
+<td></td>
+<td></td>
+</tr>
 </tr></table>
 
 # Something else
