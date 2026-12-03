@@ -17,7 +17,7 @@ Just do the stuff for fun. I am enthusiast :feelsgood:
 </tr></table>
 
 <table><tr><th colspan="4">All my projects</th></tr><tr>
-<th rowspan="3">Actively developing</th>
+<th rowspan="4">Actively developing</th>
 <td>AcidPS3 Store</td>
 <td>PS3Sweeper+</td>
 <td>Ultimate Cross Adventure</td>
@@ -29,6 +29,10 @@ Just do the stuff for fun. I am enthusiast :feelsgood:
 <td>Baldi's Basics: PS3 Edition</td>
 <td>Mario Party 4: PS3 Port</td>
 <td>DoodleBob and the Magic Pencil: PS3 Port</td>
+</tr><tr>
+<td>Hong Kong 97 for PS3</td>
+<td>Larry With a Magic Scarf</td>
+<td>Lost Faith</td>
 </tr><tr>
 <th>Not working anymore</th>
 <td>Baldi's Basics: PS3 Edition (Legacy / GMS1.4)</td>
