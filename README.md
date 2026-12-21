@@ -1,5 +1,5 @@
 # Hi people!!
-I am AcidNT3.1 (a.k.a. AcidGunner or ToySynth), just a 17 y.o. PS3 homebrews / games developer and game music composer.\
+I am AcidNT3.1 (a.k.a. AcidGunner or ToySynth), just an 18 y.o. PS3 homebrews / games developer and game music composer.\
 Just do the stuff for fun. I am enthusiast :feelsgood:
 
 <table><tr><th colspan="3">Fandoms I'm in</th></tr><tr>
