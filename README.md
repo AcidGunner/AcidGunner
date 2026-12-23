@@ -31,7 +31,7 @@ Just do the stuff for fun. I am enthusiast :feelsgood:
 <td>Larry With a Magic Scarf</td>
 </tr><tr>
 <td>Lost Faith</td>
-<td></td>
+<td>CellGram</td>
 <td></td>
 </tr><tr>
 <th rowspan="2">Not working anymore</th>
